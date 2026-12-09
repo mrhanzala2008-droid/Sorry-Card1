@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>A Sorry Card for Miss Anumta Alam</title>
+<meta name="claude:search" content="An animated apology card for a teacher, Miss Anumta Alam. A glowing envelope opens to reveal a card where the teacher asks five playful questions, then a heart-catching game, confetti, and a heartfelt tribute. Like a digital greeting card or interactive love letter.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#3b1f4a;--plum:#2a1740;--deep:#150b24;--gold:#f2c46d;--rose:#ff8fab;--paper:#fff4f6;--blush:#ffd6e0;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#3b1f4a}}
+:root[data-theme="dark"]{--ink:#3b1f4a}
+html{height:100%}*{box-sizing:border-box}
+body{margin:0;min-height:100%;background:radial-gradient(ellipse at 50% 0%,#4a2670 0%,var(--plum) 45%,var(--deep) 100%);background-attachment:fixed;font-family:Quicksand,system-ui,sans-serif;color:var(--ink);display:flex;justify-content:center;align-items:center;padding:20px;overflow-x:hidden}
+.fx{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.fx span{position:absolute;bottom:-30px;animation:rise linear infinite;opacity:.0}
+@keyframes rise{10%{opacity:.8}100%{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.stage{position:relative;z-index:1;width:100%;max-width:480px;display:flex;justify-content:center}
+.hide{display:none!important}
+/* envelope */
+#env{width:300px;height:200px;position:relative;margin:80px 0 20px;animation:float 3s ease-in-out infinite;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5))}
+@keyframes float{50%{transform:translateY(-10px)}}
+#env .back{position:absolute;inset:0;background:#d9708f;border-radius:6px}
+#env .letter{position:absolute;left:6%;bottom:8px;width:88%;height:88%;background:var(--paper);border-radius:4px;z-index:1;display:flex;align-items:center;justify-content:center;font-family:'Great Vibes',cursive;font-size:1.7rem;text-align:center;line-height:1.1;transition:transform 1s ease .7s;padding:10px}
+#env .front{position:absolute;inset:0;background:linear-gradient(160deg,#ff8fab,#e0587f);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);z-index:2;border-radius:6px}
+#env .flap{position:absolute;left:0;top:0;width:100%;height:55%;background:linear-gradient(#ff9db5,#e8678a);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;z-index:3}
+#env .seal{position:absolute;left:50%;top:55%;transform:translate(-50%,-50%);z-index:4;width:62px;height:62px;border-radius:50%;border:0;background:radial-gradient(circle at 35% 30%,#ffe29a,var(--gold) 55%,#b98a2e);font-size:1.7rem;cursor:pointer;animation:pulse 1.6s infinite;box-shadow:0 4px 10px rgba(0,0,0,.4)}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,196,109,.25)}}
+#env .seal:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#env.open{animation:none}
+#env.open .seal{opacity:0;transition:opacity .3s}
+#env.open .flap{animation:flap .8s forwards}
+@keyframes flap{0%{transform:rotateX(0);z-index:3}50%{z-index:3}51%{z-index:0}100%{transform:rotateX(180deg);z-index:0}}
+#env.open .letter{transform:translateY(-62%)}
+#env.gone{transition:all .7s ease;opacity:0;transform:scale(1.4) translateY(-40px)}
+#tap{position:absolute;top:-52px;left:0;right:0;text-align:center;color:var(--gold);font-family:'Great Vibes',cursive;font-size:1.9rem;animation:float 2s ease-in-out infinite}
+/* card */
+.card{width:100%;background:var(--paper);border-radius:18px;padding:26px 22px 28px;text-align:center;box-shadow:0 0 0 3px var(--gold),0 0 0 8px rgba(242,196,109,.25),0 30px 60px rgba(0,0,0,.5);animation:pop .9s cubic-bezier(.2,1.3,.4,1)}
+@keyframes pop{from{opacity:0;transform:translateY(60px) scale(.7) rotate(-4deg)}}
+h1{font-family:'Great Vibes',cursive;font-weight:400;font-size:3rem;line-height:1.05;margin:4px 0 8px;color:#c2305f}
+p{line-height:1.6;margin:0 0 14px}
+.miss{display:flex;gap:12px;align-items:flex-start;text-align:left;margin:10px 0 14px}
+.av{flex:none;width:54px;height:54px;border-radius:50%;background:var(--blush);display:grid;place-items:center;font-size:1.8rem;box-shadow:0 0 0 3px var(--gold)}
+.bub{background:#fff;border:2px solid var(--blush);border-radius:4px 18px 18px 18px;padding:12px 14px;min-height:64px;font-weight:700;flex:1;position:relative}
+.name{font-family:'Great Vibes',cursive;font-size:1.4rem;color:#c2305f;margin-bottom:2px;font-weight:400}
+.dots span{display:inline-block;width:8px;height:8px;margin:0 2px;border-radius:50%;background:var(--rose);animation:bounce 1s infinite}
+.dots span:nth-child(2){animation-delay:.15s}.dots span:nth-child(3){animation-delay:.3s}
+@keyframes bounce{40%{transform:translateY(-6px)}}
+.prog{display:flex;gap:6px;justify-content:center;margin-bottom:6px}
+.prog i{width:28px;height:6px;border-radius:3px;background:var(--blush);transition:background .4s}
+.prog i.on{background:#c2305f}
+button.b{font-family:inherit;font-weight:700;font-size:1rem;color:#fff;background:linear-gradient(135deg,#e0587f,#c2305f);border:0;border-radius:24px;padding:11px 20px;margin:5px;cursor:pointer;transition:transform .15s;animation:in .5s backwards}
+button.b:hover{transform:translateY(-2px) scale(1.04)}
+button.b.alt{background:linear-gradient(135deg,#f2c46d,#e0a63a);color:var(--ink)}
+button.b:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}
+.meter{height:12px;border-radius:8px;background:var(--blush);margin:0 auto 12px;overflow:hidden;max-width:280px}
+.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--rose),var(--gold));transition:width .3s}
+#field{position:relative;height:290px;border-radius:14px;background:linear-gradient(#ffe9ef,#ffd6e0);overflow:hidden;box-shadow:inset 0 0 0 2px var(--blush)}
+.heart{position:absolute;top:-44px;font-size:2.3rem;border:0;background:none;padding:6px;cursor:pointer;animation:fall linear forwards}
+@keyframes fall{to{top:300px}}
+.pop{position:absolute;font-size:1.6rem;animation:burst .6s forwards;pointer-events:none}
+@keyframes burst{to{transform:translateY(-50px) scale(1.8);opacity:0}}
+.tribute{text-align:left;background:#fff;border-radius:14px;padding:16px;border-left:5px solid var(--gold);font-size:1rem}
+.sign{font-family:'Great Vibes',cursive;font-size:1.9rem;color:#c2305f;text-align:right;line-height:1.1}
+.conf{position:fixed;top:-30px;z-index:5;pointer-events:none;animation:cf linear forwards}
+@keyframes cf{to{transform:translateY(110vh) rotate(720deg)}}
+.rcpt{list-style:none;padding:14px;margin:12px 0;background:#fff;border:2px dashed var(--blush);border-radius:10px;text-align:left;font-weight:700;font-size:.95rem}.rcpt li{padding:4px 0}
+#fun{animation:in .7s}#lol:active{transform:scale(.9) rotate(-4deg)}
+.tick{overflow:hidden;background:#c2305f;color:#fff;border-radius:8px;white-space:nowrap;font-weight:700;padding:7px 0;margin:16px 0 4px;font-size:.9rem}
+.tickin{display:inline-block;padding-left:100%;animation:tk 26s linear infinite}@keyframes tk{to{transform:translateX(-100%)}}
+.sty{background:#fff;border:2px dashed var(--rose);border-radius:12px;padding:14px;margin:10px 0;font-weight:700;min-height:84px;text-align:left;line-height:1.5}
+.shk{animation:shk .5s}@keyframes shk{20%{transform:translateX(-8px) rotate(-1deg)}40%{transform:translateX(8px) rotate(1deg)}60%{transform:translateX(-6px)}80%{transform:translateX(6px)}}
+.cert{margin-top:18px;border:4px double var(--gold);border-radius:12px;padding:16px;background:#fffaf0;text-align:center}
+.cert b{font-family:'Great Vibes',cursive;font-size:2rem;color:#c2305f;font-weight:400;display:block;line-height:1.1;margin-bottom:6px}
+.cert small{display:block;margin-top:8px;opacity:.7}
+.bearbox{margin:6px 0}
+.bearbox svg{width:200px;height:200px;overflow:visible}
+svg .hp,svg .sd{display:none}svg.happy .hp,svg.sad .sd{display:inline}
+svg.happy{animation:bob 1s ease-in-out infinite}svg.sad{animation:trem .25s infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(3deg)}}@keyframes trem{50%{transform:translateX(3px)}}
+.tear{animation:tear 1s infinite}.tear.t2{animation-delay:.5s}
+@keyframes tear{0%{transform:translateY(0);opacity:1}100%{transform:translateY(46px);opacity:0}}
+@media (prefers-reduced-motion:reduce){#env,#tap{animation:none}.fx{display:none}}
+</style>
+</head>
+<body>
+<div class="fx" id="fx" aria-hidden="true"></div>
+<main class="stage">
+
+<div id="envwrap" style="position:relative">
+ <div id="tap">tap the seal</div>
+ <div id="env">
+  <div class="back"></div>
+  <div class="letter">For Miss<br>Anumta Alam</div>
+  <div class="front"></div>
+  <div class="flap"></div>
+  <button class="seal" id="seal" aria-label="Open the card">💛</button>
+ </div>
+</div>
+
+<section class="card hide" id="c0">
+ <div style="font-size:2.2rem">🥀</div>
+ <h1>I’m truly sorry,<br>Miss Anumta Alam</h1>
+ <p>Before I say it properly, may I ask you five small questions, Miss?</p>
+ <button class="b" id="start">Yes, you may ask</button>
+</section>
+
+<section class="card hide" id="cq">
+ <div class="prog" id="prog"></div>
+ <div class="miss"><div class="av">🧑‍🎓</div><div class="bub"><div class="name">Your student</div><div id="q"></div></div></div>
+ <div id="ans"></div>
+</section>
+
+<section class="card hide" id="cb">
+ <div class="bearbox"><svg id="bear" viewBox="0 0 200 200" class="happy" role="img" aria-label="Teddy bear">
+  <circle cx="48" cy="48" r="28" fill="#8b5a3c"/><circle cx="48" cy="48" r="14" fill="#e8b99a"/>
+  <circle cx="152" cy="48" r="28" fill="#8b5a3c"/><circle cx="152" cy="48" r="14" fill="#e8b99a"/>
+  <circle cx="100" cy="108" r="72" fill="#a0693f"/>
+  <ellipse cx="100" cy="132" rx="34" ry="25" fill="#ecc9a6"/>
+  <g class="hp"><path d="M62 98 Q72 84 82 98" stroke="#2a1740" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M118 98 Q128 84 138 98" stroke="#2a1740" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="56" cy="122" r="10" fill="#ff8fab" opacity=".6"/><circle cx="144" cy="122" r="10" fill="#ff8fab" opacity=".6"/><path d="M80 134 Q100 158 120 134 Z" fill="#c2305f" stroke="#2a1740" stroke-width="4" stroke-linejoin="round"/></g>
+  <g class="sd"><circle cx="74" cy="96" r="8" fill="#2a1740"/><circle cx="126" cy="96" r="8" fill="#2a1740"/><circle cx="71" cy="93" r="2.5" fill="#fff"/><circle cx="123" cy="93" r="2.5" fill="#fff"/><path d="M62 82 L84 88 M138 82 L116 88" stroke="#2a1740" stroke-width="4" stroke-linecap="round"/><path d="M84 148 Q100 130 116 148" stroke="#2a1740" stroke-width="4.5" fill="none" stroke-linecap="round"/><ellipse class="tear" cx="72" cy="108" rx="5" ry="8" fill="#6ec1ff"/><ellipse class="tear t2" cx="128" cy="108" rx="5" ry="8" fill="#6ec1ff"/></g>
+  <ellipse cx="100" cy="118" rx="10" ry="7" fill="#2a1740"/>
+ </svg></div>
+ <h1 id="bh" style="font-size:2.4rem"></h1>
+ <p id="bt" style="font-weight:700"></p>
+ <div id="bb"></div>
+</section>
+
+<section class="card hide" id="cg">
+ <h1>Win her heart back</h1>
+ <p>Catch 7 hearts to fill Miss’s forgiveness meter.</p>
+ <div class="meter"><i id="fill"></i></div>
+ <div id="field"></div>
+ <p id="cnt" style="margin:10px 0 0;font-weight:700">0 / 7</p>
+</section>
+
+<section class="card hide" id="cf">
+ <div style="font-size:2.4rem">🌹</div>
+ <h1>You forgive me.<br>Thank you!</h1>
+ <p>I’m so grateful, Miss Anumta. I promise to do better.</p>
+ <div class="tribute">You are the kind of teacher people remember for the rest of their lives. You explain with patience, you correct with kindness, and you see more in your students than they see in themselves. Your classroom feels safe because you listen before you judge. Every lesson you give carries something extra: courage, honesty, and the belief that we can always grow. Thank you for never giving up on us. We are lucky to learn from someone as brilliant and warm-hearted as you.</div>
+ <div class="sign" style="margin-top:12px">With love and respect,<br>Your student 💛</div>
+ <button class="b alt" id="more" style="margin-top:14px">One more thing, Miss… 😏</button>
+ <div id="fun" class="hide">
+  <div class="tick"><div class="tickin">🚨 BREAKING NEWS: Student apologizes to Miss Anumta Alam, scientists confirm it is 100% real • Class monitor faints • Chalk declares itself neutral • Homework spotted feeling nervous • Whiteboard marker says “not my fault” 🚨</div></div>
+  <h1 style="font-size:2.3rem;margin-top:14px">Pick my apology style 🎭</h1>
+  <div id="styb"><button class="b" data-s="d">Drama serial 😭</button><button class="b" data-s="r">Rapper 🎤</button><button class="b" data-s="x">Robot 🤖</button><button class="b" data-s="s">Shayari 🌹</button><button class="b" data-s="h">Superhero 🦸</button></div>
+  <div class="sty" id="sty">Choose a style, Miss… 👆</div>
+  <h1 style="font-size:2.3rem">Tears machine 💦</h1>
+  <button class="b" id="cry">Make me cry 😭</button>
+  <div id="ct" style="font-weight:700;min-height:24px">Tears produced: 0 litres</div>
+  <h1 style="font-size:2.3rem;margin-top:14px">Miss’s Laugh-o-meter</h1>
+  <div class="meter"><i id="lm"></i></div>
+  <div id="lt" style="font-weight:700;min-height:26px;margin-bottom:6px">Miss is thinking… 🙂</div>
+  <button class="b" id="lol">Tap if you’re laughing 😂</button>
+  <button class="b alt" id="det">Give me detention 😇</button>
+  <div id="dt" style="font-weight:700;margin-top:8px;min-height:24px"></div>
+  <div class="cert"><b>Certificate of Forgiveness</b>Miss Anumta Alam has officially forgiven her student.<br>Student owes: 1 cup of chai ☕, 0 excuses, unlimited respect.<br>Valid forever. Not refundable. The dog was not involved 🐶<small>Signed: Miss Anumta Alam (with a smile) ✍️</small></div>
+ </div>
+</section>
+
+
+
+</main>
+<script>
+var $=function(i){return document.getElementById(i)};
+var Q=[
+{q:"Miss Anumta, may I tell you something that comes straight from my heart?",a:["Yes, go ahead","I’m listening"]},
+{q:"Miss, if kindness were a subject, who would score full marks?",a:["Hmm, maybe me 😄","I’ll let you say it"]},
+{q:"If I say sorry with my whole heart, will you hear me out?",a:["I will, always","Say it, I’m ready"]},
+{q:"Can I promise to be a better student from today, Miss?",a:["Yes, I’d love that","I’ll hold you to it 😉"]},
+{q:"Miss Anumta Alam… will you please forgive me?",a:["Yes, I forgive you 💛"],last:1}
+];
+var i=0,score=0,timer;
+/* floating sparkles */
+(function(){var f=$("fx"),s=["✦","🌸","✧","💛","✨"];
+for(var k=0;k<22;k++){var e=document.createElement("span");e.textContent=s[k%s.length];
+e.style.left=Math.random()*100+"%";e.style.fontSize=(10+Math.random()*16)+"px";e.style.color="#f2c46d";
+e.style.animationDuration=(9+Math.random()*10)+"s";e.style.animationDelay=(-Math.random()*14)+"s";f.appendChild(e)}})();
+function show(id){["c0","cq","cb","cg","cf"].forEach(function(x){$(x).classList.toggle("hide",x!==id)})}
+/* envelope */
+$("seal").onclick=function(){
+ $("tap").style.display="none";$("env").classList.add("open");
+ setTimeout(function(){$("env").classList.add("gone")},2300);
+ setTimeout(function(){$("envwrap").classList.add("hide");show("c0")},3000);
+};
+$("start").onclick=function(){show("cq");ask()};
+/* questions */
+function type(el,text,done){el.textContent="";var n=0;(function t(){el.textContent=text.slice(0,++n);if(n<text.length)setTimeout(t,22);else done&&done()})()}
+function ask(){
+ var o=Q[i],p=$("prog");p.innerHTML="";
+ for(var k=0;k<5;k++){var d=document.createElement("i");if(k<=i)d.className="on";p.appendChild(d)}
+ var q=$("q"),box=$("ans");box.innerHTML="";
+ q.innerHTML='<span class="dots"><span></span><span></span><span></span></span>';
+ setTimeout(function(){type(q,o.q,function(){
+  o.a.forEach(function(t,k){var b=document.createElement("button");b.className="b";b.textContent=t;b.style.animationDelay=k*.15+"s";b.onclick=o.last?function(){bear(true)}:next;box.appendChild(b)});
+  if(o.last){var n=document.createElement("button");n.className="b alt";n.textContent="No 😤";n.style.animationDelay=".3s";n.onclick=function(){bear(false)};box.appendChild(n)}
+ })},700);
+}
+function next(){i++;if(i<Q.length)ask();else go()}
+/* game */
+function spawn(){
+ var f=$("field"),h=document.createElement("button");
+ h.className="heart";h.textContent=["💛","💖","💗","🌸"][Math.floor(Math.random()*4)];
+ h.setAttribute("aria-label","Catch heart");
+ h.style.left=Math.random()*(f.clientWidth-56)+"px";h.style.animationDuration=(2.8+Math.random()*2)+"s";
+ h.onclick=function(){
+  var b=document.createElement("div");b.className="pop";b.textContent="✨";b.style.left=h.style.left;b.style.top=h.offsetTop+"px";f.appendChild(b);setTimeout(function(){b.remove()},600);
+  h.remove();score++;upd();
+  if(score>=7){clearInterval(timer);setTimeout(function(){show("cf");confetti()},450)}};
+ h.addEventListener("animationend",function(){h.remove()});f.appendChild(h);
+}
+function upd(){$("fill").style.width=Math.min(100,score/7*100)+"%";$("cnt").textContent=score+" / 7"}
+function confetti(){var c=["🎉","💛","🌸","✨","💖","🎊"];
+ for(var k=0;k<45;k++){(function(k){setTimeout(function(){var e=document.createElement("div");e.className="conf";e.textContent=c[k%c.length];
+ e.style.left=Math.random()*100+"vw";e.style.fontSize=(16+Math.random()*18)+"px";e.style.animationDuration=(3+Math.random()*3)+"s";
+ document.body.appendChild(e);setTimeout(function(){e.remove()},6500)},k*70)})(k)}}
+/* bear */
+var nc=0,NL=["The bear cried 3 litres 💦 Please, Miss!","Now the bear is hugging my legs 🥺 Treat for everyone if you forgive!","Even the bear’s tissue box is empty 🧻 Please forgive me!"];
+function go(){show("cg");score=0;upd();timer=setInterval(spawn,620)}
+function bear(yes){
+ show("cb");$("bear").setAttribute("class",yes?"happy":"sad");
+ var b=$("bb");b.innerHTML="";
+ function mk(t,f,alt){var x=document.createElement("button");x.className="b"+(alt?" alt":"");x.textContent=t;x.onclick=f;b.appendChild(x)}
+ if(yes){
+  $("bh").textContent="Yay! 🎉";
+  $("bt").textContent="The bear is smiling because you forgave me, Miss! And since you forgave me… please give a treat to your students, hehehe 🍫🍩🍕";
+  treat();
+  mk("Treat accepted, let’s play 🎮",go);
+ }else{
+  $("bh").textContent="Waaah! 😭";
+  $("bt").textContent="The bear is crying because you said no… Please forgive me! And if you forgive me, please give a treat to your students, hehehe 🍫";
+  mk("Okay, I forgive you 🥹",function(){bear(true)});
+  mk("Still no 😤",function(){$("bt").textContent=NL[nc%NL.length];nc++;var e=$("bear");e.style.transform="scale("+(1+Math.min(nc,3)*.05)+")"},true);
+ }
+}
+function treat(){
+ for(var k=0;k<30;k++){(function(k){setTimeout(function(){var e=document.createElement("div");e.className="conf";e.textContent=["🍫","🍩","🍕","🍦","🧁"][k%5];
+ e.style.left=Math.random()*100+"vw";e.style.fontSize=(22+Math.random()*18)+"px";e.style.animationDuration=(2.5+Math.random()*2.5)+"s";
+ document.body.appendChild(e);setTimeout(function(){e.remove()},5500)},k*70)})(k)}
+}
+/* funny ending */
+var lv=0,dn=0,tc=0;
+var LT=["Tiny smile 🙂","Giggle 😄","Okay, that was funny 😆","LOL 😂","Can’t breathe 🤣","Miss is crying with laughter 😭😂","Mission complete! Miss laughed, apology accepted twice 🏆"];
+var DT=["Request denied: you already forgave me 😎","Okay, but detention must be a pizza party 🍕","Fine. I bring chai ☕ for Miss and do 10 sit-ups. Deal?","Miss, even the detention room misses you 😂"];
+var ST={
+d:"🎻 *sad violin* Miss… main 40 episodes tak rota rahunga, 3 baar behosh hounga, aur 2 baar background music ke saath maafi maangunga 😭",
+r:"🎤 Yo yo Miss Anumta, I got no excuse, my homework’s not on the loose, forgive me please, I’ll bring you chai with ease! 🔥",
+x:"🤖 BEEP BOOP. ERROR 404: EXCUSE NOT FOUND. Apology.exe running… 99%… Miss, please press FORGIVE to continue.",
+s:"🌹 Gulaab bhi laal, Miss ka marker bhi laal, maaf kar dein Miss, warna mera hoga bura haal!",
+h:"🦸 I am Captain Sorry! My power: saying sorry in 7 languages. My weakness: Miss’s stare."
+};
+document.querySelectorAll("#styb button").forEach(function(b){b.onclick=function(){
+ var e=$("sty");e.textContent=ST[b.getAttribute("data-s")];e.classList.remove("shk");void e.offsetWidth;e.classList.add("shk")}});
+$("more").onclick=function(){$("more").classList.add("hide");$("fun").classList.remove("hide");$("fun").scrollIntoView({behavior:"smooth"})};
+$("cry").onclick=function(){
+ tc++;$("ct").textContent="Tears produced: "+(tc*3)+" litres 💦 "+(tc>3?"Miss, please send a tissue 🤧":"");
+ for(var k=0;k<14;k++){(function(k){setTimeout(function(){var e=document.createElement("div");e.className="conf";e.textContent=k%3?"💧":"😭";
+ e.style.left=Math.random()*100+"vw";e.style.fontSize=(18+Math.random()*16)+"px";e.style.animationDuration=(1.8+Math.random()*1.5)+"s";
+ document.body.appendChild(e);setTimeout(function(){e.remove()},3500)},k*50)})(k)}
+ var c=$("cf");c.classList.remove("shk");void c.offsetWidth;c.classList.add("shk");
+};
+$("lol").onclick=function(){
+ if(lv<7)lv++;
+ $("lm").style.width=lv/7*100+"%";$("lt").textContent=LT[lv-1];
+ if(lv===7){laughRain();lv=0;setTimeout(function(){$("lm").style.width="0";$("lt").textContent="Again? Miss, you’re hooked 😆"},3500)}
+};
+$("det").onclick=function(){$("dt").textContent=DT[dn%DT.length];dn++};
+function laughRain(){
+ for(var k=0;k<40;k++){(function(k){setTimeout(function(){var e=document.createElement("div");e.className="conf";e.textContent=["😂","🤣","😆","💛"][k%4];
+ e.style.left=Math.random()*100+"vw";e.style.fontSize=(22+Math.random()*20)+"px";e.style.animationDuration=(2.5+Math.random()*2.5)+"s";
+ document.body.appendChild(e);setTimeout(function(){e.remove()},5500)},k*60)})(k)}
+}
+</script>
+</body>
+</html>
